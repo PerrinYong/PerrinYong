@@ -60,7 +60,7 @@
 
 ## Projects
 
-<p><sub><strong>I · Reliable Agent Systems &amp; Governance</strong></sub></p>
+<p><sub><strong>I · Agent Engineering, CI/CD Delivery &amp; Governance</strong></sub></p>
 
 ### [CrewBee](https://github.com/CrewBeeLab/CrewBee) · `Agent Team Asset Layer`
 
@@ -68,17 +68,23 @@ Turn scattered prompts, agents, rules, review flows, and completion criteria int
 
 [Website](https://www.crewbee.art) · [Installation](https://github.com/CrewBeeLab/CrewBee/blob/main/docs/guide/installation.md) · [Multi-Harness Previews](https://github.com/CrewBeeLab/CrewBee/blob/main/docs/harnesses/PREVIEW.md)
 
+### [JOps for Jenkins](https://github.com/PerrinYong/jops-for-jenkins) · `Agent-First Jenkins CI/CD Skill`
+
+Agent-first Skill, Codex Plugin, and zero-dependency Go CLI (`jops`) helping coding agents build and maintain Jenkins pipelines, track runs, diagnose failures, and verify delivery with fewer steps and tokens.
+
+[Install with Codex](https://github.com/PerrinYong/jops-for-jenkins#install-with-codex) · [Agent Playbook](https://github.com/PerrinYong/jops-for-jenkins/blob/main/docs/agent-playbook.md) · [CI Tool Selection in the Agent Era](https://www.pystone.net/en/notes/agent-era-ci-tool-selection/)
+
+### [PilotDeck](https://github.com/PilotDeckAgentLabs/PilotDeck) · `ProjectOps × AgentOps Console`
+
+Lightweight self-hosted web console and Skill (`Flask + Vue 3 + SQLite`) for cross-project agent task supervision, owner approvals, append-only audit trails, delivery reports, and token cost observability.
+
 ### [Waggle](https://github.com/CrewBeeLab/Waggle) · `Governed Agent Control Plane`
 
 Software-first Agent Harness exposing product capabilities as bounded skills with permission boundaries, Tool Proxy enforcement, confirmations, and audit evidence.
 
 [TypeScript SDK](https://www.npmjs.com/package/@crewbeelab/waggle-sdk) · [Agent Harness Case Study](https://www.pystone.net/en/notes/agent-harness-context-overflow-case-study/)
 
-### [PilotDeck](https://github.com/PilotDeckAgentLabs/PilotDeck) · `ProjectOps × AgentOps Console`
-
-Lightweight self-hosted web console (`Flask + Vue 3 + SQLite`) for multi-agent project tracking, append-only audit trails, and token cost observability.
-
-<p><sub><strong>II · Engineering Infrastructure, CI/CD &amp; Knowledge Systems</strong></sub></p>
+<p><sub><strong>II · Engineering Infrastructure, Tooling &amp; Knowledge Systems</strong></sub></p>
 
 ### [See the Forest · 见林](https://seetheforest.net/?utm_source=github&utm_medium=profile&utm_campaign=see_the_forest&utm_content=product_website) · `A Knowledge Evolution System`
 
@@ -89,12 +95,6 @@ Graph-first knowledge evolution and blogging system turning connected notes into
 ### [PySide6 Windows Desktop Infra](https://github.com/PerrinYong/pyside6-windows-desktop-infra) · `Windows Desktop Baseline`
 
 End-to-end Windows engineering baseline carrying PySide6 tools from Qt Designer `.ui` forms and isolated subprocess orchestration to smoke-tested releases.
-
-### [Jenkins Harness](https://github.com/PerrinYong/jenkins-harness) · `Deterministic CI/CD & Agent Skill`
-
-Go CLI and AI Agent Skill for deterministic Jenkins operations: drift-checked config `plan/apply`, resumable build tracking, and bounded failure diagnosis.
-
-[CI Tool Selection in the Agent Era](https://www.pystone.net/en/notes/agent-era-ci-tool-selection/)
 
 ### [ProfileCraft](https://github.com/PerrinYong/profile-craft) · `Evidence-Led Profile Toolkit`
 
