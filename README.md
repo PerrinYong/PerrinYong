@@ -14,8 +14,8 @@
           <img src="./assets/seetheforest-hero-gist-v2.png" alt="See the Forest · 见林 — Read the Gist: concept and architecture" width="100%" />
         </a>
       </p>
-      <a href="https://www.pystone.net/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=see_the_forest&amp;utm_content=knowledge_network_preview">
-        <img src="./assets/see-the-forest-knowledge-network-20260928.png" alt="See the Forest knowledge network at www.pystone.net" width="100%" />
+      <a href="https://perrinyong.com/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=see_the_forest&amp;utm_content=knowledge_network_preview">
+        <img src="./assets/see-the-forest-knowledge-network-20260928.png" alt="See the Forest knowledge network at perrinyong.com" width="100%" />
       </a>
     </td>
   </tr>
@@ -27,7 +27,7 @@
   &nbsp;·&nbsp; <a href="#projects">Projects</a>
   &nbsp;·&nbsp; <a href="#user-content-engineering-toolbox">Toolbox</a>
   &nbsp;·&nbsp; <a href="#user-content-what-i-share">What I share</a>
-  &nbsp;·&nbsp; <a href="https://www.pystone.net/">Blog (pystone.net)</a>
+  &nbsp;·&nbsp; <a href="https://perrinyong.com/">Blog (perrinyong.com)</a>
   &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/yong-perrin-75671b405/">LinkedIn</a>
 </p>
 
@@ -58,6 +58,19 @@
   <sub><strong>Engines:</strong> Unity · Unreal · Cocos &nbsp;·&nbsp; <strong>Systems:</strong> CI/CD · Automated testing · SDKs · Native plugins · Diagnostics · Observability · Agent review workflows</sub>
 </p>
 
+## See the Forest Atlas
+
+It started as a map of my notes. Then I added a black hole.
+
+<a href="https://perrinyong.com/en/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/atlas-play-en.png" />
+    <img src="./assets/atlas-play-en.gif" width="896" alt="Atlas gameplay on perrinyong.com: a black hole draws in stars on the left, and a spiky ball pops them on the right." />
+  </picture>
+</a>
+
+<sub>Play the live 490-node web star map at <a href="https://perrinyong.com/en/"><strong>perrinyong.com</strong></a>, or use your own vault by searching <strong>See the Forest Atlas</strong> in Obsidian desktop Community plugins.</sub>
+
 ## Projects
 
 <p><sub><strong>I · Agent Engineering, CI/CD Delivery &amp; Governance</strong></sub></p>
@@ -72,7 +85,7 @@ Turn scattered prompts, agents, rules, review flows, and completion criteria int
 
 Agent-first Skill, Codex Plugin, and zero-dependency Go CLI (`jops`) helping coding agents build and maintain Jenkins pipelines, track runs, diagnose failures, and verify delivery with fewer steps and tokens.
 
-[Install with Codex](https://github.com/PerrinYong/jops-for-jenkins#install-with-codex) · [Agent Playbook](https://github.com/PerrinYong/jops-for-jenkins/blob/main/docs/agent-playbook.md) · [CI Tool Selection in the Agent Era](https://www.pystone.net/en/notes/agent-era-ci-tool-selection/)
+[Install with Codex](https://github.com/PerrinYong/jops-for-jenkins#install-with-codex) · [Agent Playbook](https://github.com/PerrinYong/jops-for-jenkins/blob/main/docs/agent-playbook.md) · [CI Tool Selection in the Agent Era](https://perrinyong.com/en/notes/agent-era-ci-tool-selection/)
 
 ### [PilotDeck](https://github.com/PilotDeckAgentLabs/PilotDeck) · `ProjectOps × AgentOps Console`
 
@@ -82,7 +95,7 @@ Lightweight self-hosted web console and Skill (`Flask + Vue 3 + SQLite`) for cro
 
 Software-first Agent Harness exposing product capabilities as bounded skills with permission boundaries, Tool Proxy enforcement, confirmations, and audit evidence.
 
-[TypeScript SDK](https://www.npmjs.com/package/@crewbeelab/waggle-sdk) · [Agent Harness Case Study](https://www.pystone.net/en/notes/agent-harness-context-overflow-case-study/)
+[TypeScript SDK](https://www.npmjs.com/package/@crewbeelab/waggle-sdk) · [Agent Harness Case Study](https://perrinyong.com/en/notes/agent-harness-context-overflow-case-study/)
 
 <p><sub><strong>II · Engineering Infrastructure, Tooling &amp; Knowledge Systems</strong></sub></p>
 
@@ -90,7 +103,7 @@ Software-first Agent Harness exposing product capabilities as bounded skills wit
 
 Graph-first knowledge evolution and blogging system turning connected notes into a living network explored by people and read by Agents.
 
-**See the trees. See the forest.** · [Live Knowledge Network](https://www.pystone.net/?utm_source=github&utm_medium=profile&utm_campaign=see_the_forest&utm_content=live_network) · [Concept & Architecture](https://gist.github.com/PerrinYong/c9c231cb1a96c22a7244c67d817f5997#file-see-the-forest-en-md)
+**See the trees. See the forest.** · [Live Knowledge Network](https://perrinyong.com/?utm_source=github&utm_medium=profile&utm_campaign=see_the_forest&utm_content=live_network) · [Concept & Architecture](https://gist.github.com/PerrinYong/c9c231cb1a96c22a7244c67d817f5997#file-see-the-forest-en-md)
 
 ### [PySide6 Windows Desktop Infra](https://github.com/PerrinYong/pyside6-windows-desktop-infra) · `Windows Desktop Baseline`
 
