@@ -1,75 +1,36 @@
-<table width="100%">
-  <tr>
-    <td width="38%" align="center" valign="middle">
-      <a href="https://seetheforest.net/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=see_the_forest&amp;utm_content=xiaoyao_greeting">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/xiaoyao-idle-poster.jpg" />
-          <img src="./assets/xiaoyao-idle-github.gif" alt="见林小妖 · Xiaoyao gently waves hello — visit See the Forest" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="62%" align="center" valign="middle">
-      <p>
-        <a href="https://gist.github.com/PerrinYong/c9c231cb1a96c22a7244c67d817f5997#file-see-the-forest-en-md">
-          <img src="./assets/seetheforest-hero-gist-v2.png" alt="See the Forest · 见林 — Read the Gist: concept and architecture" width="100%" />
-        </a>
-      </p>
-      <a href="https://perrinyong.com/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=see_the_forest&amp;utm_content=knowledge_network_preview">
-        <img src="./assets/see-the-forest-knowledge-network-20260928.png" alt="See the Forest knowledge network at perrinyong.com" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
 <p>
-  <strong>Cross-Platform Software Engineer · Product Builder</strong><br />
-  <em>Turning complex workflows into reliable software.</em>
-  &nbsp;·&nbsp; <a href="#projects">Projects</a>
-  &nbsp;·&nbsp; <a href="#user-content-engineering-toolbox">Toolbox</a>
-  &nbsp;·&nbsp; <a href="#user-content-what-i-share">What I share</a>
-  &nbsp;·&nbsp; <a href="https://perrinyong.com/">Blog (perrinyong.com)</a>
-  &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/yong-perrin-75671b405/">LinkedIn</a>
+  <a href="https://perrinyong.com/en/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=see_the_forest&amp;utm_content=knowledge_network_preview">
+    <img src="./assets/atlas-notes-en.jpg" width="100%" alt="Every star is a note. Explore Perrin Yong’s interactive blog." />
+  </a>
 </p>
 
-<div>
-  <strong>Reliable software across languages, runtimes, platforms, delivery systems, and human–agent workflows.</strong><br />
-  <kbd>6+ years</kbd>&nbsp;
-  <kbd>CI/CD &amp; testing</kbd>&nbsp;
-  <kbd>SDKs &amp; tooling</kbd>&nbsp;
-  <kbd>Diagnostics</kbd>&nbsp;
-  <kbd>Agent engineering</kbd>
-</div>
+**Perrin Yong · Cross-platform software engineer &amp; product builder**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerrinYong/PerrinYong/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PerrinYong/PerrinYong/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/PerrinYong/PerrinYong/output/github-contribution-grid-snake.svg" alt="Animated snake moving through Yong's GitHub contribution grid." width="100%" />
-</picture>
+I write about debugging game engines, shipping SDKs and figuring out when to trust an AI agent.
 
-<a id="engineering-toolbox"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/toolbox-light.svg" />
-  <img src="./assets/toolbox-dark.svg" alt="Engineering toolbox: C#, C++, Java, Python, TypeScript, Go, Windows, Android, iOS, WebGL, Unity, Unreal, Cocos, CI/CD, and SDKs" width="100%" />
-</picture>
+[Explore my notes](https://perrinyong.com/en/) · [中文博客](https://perrinyong.com/) · [Projects](#projects) · [Toolbox](#engineering-toolbox) · [What I share](#user-content-what-i-share) · [LinkedIn](https://www.linkedin.com/in/yong-perrin-75671b405/)
 
-<p>
-  <sub><strong>Languages:</strong> C# · C++ · Java · Python · Go · JavaScript / TypeScript &nbsp;·&nbsp; <strong>Platforms:</strong> Windows · Android · iOS · WebGL</sub><br />
-  <sub><strong>Engines:</strong> Unity · Unreal · Cocos &nbsp;·&nbsp; <strong>Systems:</strong> CI/CD · Automated testing · SDKs · Native plugins · Diagnostics · Observability · Agent review workflows</sub>
+## Engineering toolbox
+
+<p align="center">
+  <img src="./assets/languages.svg" width="406" alt="Languages: C#, C++, Java, Python, Go, JavaScript and TypeScript" />
+  <img src="./assets/platforms.svg" width="406" alt="Platforms and engines: Windows, Android, iOS, WebGL, Unity, Unreal Engine and Cocos" />
 </p>
+
+For **6+ years**, I’ve worked on cross-platform software, from native plugins to CI/CD pipelines. I build tools for automated testing, diagnostics, observability and code review.
 
 ## See the Forest Atlas
 
-It started as a map of my notes. Then I added a black hole.
+I mapped my notes, then gave the map a black hole. Pick a star to read a note, or see how many you can swallow.
 
 <a href="https://perrinyong.com/en/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/atlas-play-en.png" />
-    <img src="./assets/atlas-play-en.gif" width="896" alt="Atlas gameplay on perrinyong.com: a black hole draws in stars on the left, and a spiky ball pops them on the right." />
+    <img src="./assets/atlas-play-en.gif" width="100%" alt="A black hole draws in notes on the left. A spiky ball pops them on the right." />
   </picture>
 </a>
 
-<sub>Play the live 490-node web star map at <a href="https://perrinyong.com/en/"><strong>perrinyong.com</strong></a>, or use your own vault by searching <strong>See the Forest Atlas</strong> in Obsidian desktop Community plugins.</sub>
+[Play on my blog](https://perrinyong.com/en/) · To play with your own notes, search for **See the Forest Atlas** in Obsidian’s Community plugins on desktop.
 
 ## Projects
 
@@ -101,9 +62,18 @@ Software-first Agent Harness exposing product capabilities as bounded skills wit
 
 ### [See the Forest · 见林](https://seetheforest.net/?utm_source=github&utm_medium=profile&utm_campaign=see_the_forest&utm_content=product_website) · `A Knowledge Evolution System`
 
+<a href="https://seetheforest.net/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=see_the_forest&amp;utm_content=xiaoyao_greeting">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/xiaoyao-idle-poster.jpg" />
+    <img align="right" src="./assets/xiaoyao-idle-github.gif" width="84" alt="见林小妖 · Xiaoyao waves hello" />
+  </picture>
+</a>
+
 Graph-first knowledge evolution and blogging system turning connected notes into a living network explored by people and read by Agents.
 
 **See the trees. See the forest.** · [Live Knowledge Network](https://perrinyong.com/?utm_source=github&utm_medium=profile&utm_campaign=see_the_forest&utm_content=live_network) · [Concept & Architecture](https://gist.github.com/PerrinYong/c9c231cb1a96c22a7244c67d817f5997#file-see-the-forest-en-md)
+
+<br clear="right" />
 
 ### [PySide6 Windows Desktop Infra](https://github.com/PerrinYong/pyside6-windows-desktop-infra) · `Windows Desktop Baseline`
 
@@ -138,6 +108,12 @@ Agent Skill and Playwright four-condition renderer for auditing, designing, and 
     </td>
   </tr>
 </table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerrinYong/PerrinYong/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PerrinYong/PerrinYong/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/PerrinYong/PerrinYong/output/github-contribution-grid-snake.svg" alt="Animated snake moving through Yong's GitHub contribution grid." width="100%" />
+</picture>
 
 ---
 
