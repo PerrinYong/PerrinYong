@@ -83,6 +83,12 @@ End-to-end Windows engineering baseline carrying PySide6 tools from Qt Designer 
 
 Agent Skill and Playwright four-condition renderer for auditing, designing, and verifying GitHub Profiles and developer portfolios across devices and themes.
 
+### [Awesome CLI for Agents](https://github.com/PerrinYong/awesome-cli-for-agents) · `Agent-First CLI Directory & Skill`
+
+Open catalog, searchable web directory, and installable `SKILL.md` (`llms.txt`) tracking 90+ verified `--json`, non-interactive, token-lean CLIs and headless micro-engines for AI coding agents.
+
+[Searchable Directory](https://perrinyong.github.io/awesome-cli-for-agents/) · [Agent Skill (`SKILL.md`)](https://github.com/PerrinYong/awesome-cli-for-agents/blob/main/SKILL.md)
+
 <a id="what-i-share"></a>
 <table align="center" width="100%">
   <tr>
