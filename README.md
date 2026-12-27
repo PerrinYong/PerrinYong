@@ -1,6 +1,6 @@
 <p>
   <a href="https://perrinyong.com/en/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=see_the_forest&amp;utm_content=knowledge_network_preview">
-    <img src="./assets/atlas-notes-en.jpg" width="100%" alt="Every star is a note. Explore Perrin Yong’s interactive blog." />
+    <img src="https://raw.githubusercontent.com/PerrinYong/PerrinYong/614eb10b823abb7c4dd904b8db58e310f81966a1/assets/atlas-notes-en.jpg" width="100%" alt="Every star is a note. Explore Perrin Yong’s interactive blog." />
   </a>
 </p>
 
@@ -18,11 +18,11 @@ I write about debugging game engines, shipping SDKs and figuring out when to tru
 
 **[PilotDeck](https://github.com/PilotDeckAgentLabs/PilotDeck)** — Review agent tasks, approve changes and track token costs across projects in one self-hosted dashboard.
 
-**[Awesome CLI for Agents](https://github.com/PerrinYong/awesome-cli-for-agents)** — Find CLI tools with non-interactive commands and JSON output for AI agents. [Browse the directory](https://perrinyong.github.io/awesome-cli-for-agents/)
+**[CID Insights](https://github.com/PerrinYong/chinese-independent-developer-insights)** — Explore 2,900+ projects by Chinese indie developers and compare the problems they solve and the technologies they use.
 
 **[ProfileCraft](https://github.com/PerrinYong/profile-craft)** — Preview GitHub profiles on desktop and mobile in both light and dark modes.
 
-**[PySide6 Windows Desktop Infra](https://github.com/PerrinYong/pyside6-windows-desktop-infra)** — Build Windows apps from Qt Designer forms, run tasks in isolated processes and smoke-test releases.
+**[Awesome CLI for Agents](https://github.com/PerrinYong/awesome-cli-for-agents)** — Find CLI tools with non-interactive commands and JSON output for AI agents. [Browse the directory](https://perrinyong.github.io/awesome-cli-for-agents/)
 
 ## Engineering toolbox
 
