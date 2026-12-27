@@ -18,6 +18,8 @@ I write about debugging game engines, shipping SDKs and figuring out when to tru
 
 **[PilotDeck](https://github.com/PilotDeckAgentLabs/PilotDeck)** — Review agent tasks, approve changes and track token costs across projects in one self-hosted dashboard.
 
+**[See The Atlas](https://seetheatlas.com/)** — Run interactive 3D engineering and science experiments in your browser, from Hoover Dam turbine cavitation to editable marble and watershed labs you can share with a friend.
+
 **[CID Insights](https://github.com/PerrinYong/chinese-independent-developer-insights)** — Explore 2,900+ projects by Chinese indie developers and compare the problems they solve and the technologies they use.
 
 **[ProfileCraft](https://github.com/PerrinYong/profile-craft)** — Preview GitHub profiles on desktop and mobile in both light and dark modes.
