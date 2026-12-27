@@ -1,3 +1,9 @@
+<p>
+  <a href="https://perrinyong.com/en/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=see_the_forest&amp;utm_content=knowledge_network_preview">
+    <img src="./assets/atlas-notes-en.jpg" width="100%" alt="Every star is a note. Explore Perrin Yong’s interactive blog." />
+  </a>
+</p>
+
 **Perrin Yong · Cross-platform software engineer & product builder**
 
 I write about debugging game engines, shipping SDKs and figuring out when to trust an AI agent.
