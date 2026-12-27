@@ -2,7 +2,7 @@
 
 I write about debugging game engines, shipping SDKs and figuring out when to trust an AI agent.
 
-[Blog](https://perrinyong.com/en/) · [中文博客](https://perrinyong.com/) · [Engineering toolbox](#engineering-toolbox) · [Interactive atlas](#see-the-forest-atlas)
+[Blog](https://perrinyong.com/en/) · [中文博客](https://perrinyong.com/) · [Engineering toolbox](#engineering-toolbox) · [Interactive atlas](#see-the-forest-atlas) · [Obsidian plugin](https://community.obsidian.md/plugins/seetheforest-atlas)
 
 ## Projects
 
@@ -44,7 +44,7 @@ I mapped my notes, then gave the map a black hole. [Play on my blog](https://per
   </picture>
 </a>
 
-To play with your own notes, search for **See the Forest Atlas** in Community plugins in Obsidian for desktop.
+Turn your own Obsidian vault into a playable star map and a shareable knowledge calling card — install **[See the Forest Atlas](https://community.obsidian.md/plugins/seetheforest-atlas)** on desktop ([GitHub](https://github.com/SeeTForest/seetheforest-obsidian-plugin)).
 
 ---
 
