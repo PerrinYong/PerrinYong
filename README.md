@@ -18,7 +18,7 @@ I write about debugging game engines, shipping SDKs and figuring out when to tru
 
 **[PilotDeck](https://github.com/PilotDeckAgentLabs/PilotDeck)** — Review agent tasks, approve changes and track token costs across projects in one self-hosted dashboard.
 
-**[See The Atlas](https://seetheatlas.com/)** — Run interactive 3D engineering and science experiments in your browser, from Hoover Dam turbine cavitation to editable marble and watershed labs you can share with a friend.
+**[See The Atlas](https://seetheatlas.com/)** — Interactive 3D browser experiments and playable science models — sculpt and share a 3D planet cake in **[Eat the Earth](https://seetheatlas.com/eat-the-earth/)**, trace Hoover Dam turbine cavitation, or tweak editable marble and watershed labs.
 
 **[CID Insights](https://github.com/PerrinYong/chinese-independent-developer-insights)** — Explore 2,900+ projects by Chinese indie developers and compare the problems they solve and the technologies they use.
 
